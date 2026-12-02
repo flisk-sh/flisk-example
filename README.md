@@ -193,3 +193,5 @@ Use the same pattern for the other three resources.
   &nbsp;&nbsp;/&nbsp;&nbsp;
   MIT
 </p>
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for setup, checks, and pull requests.
