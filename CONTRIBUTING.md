@@ -2,7 +2,7 @@
 
 ## Set up and verify
 
-Install Bun and the Flisk CLI, start Docker, and install Tilt. Run `bun install --frozen-lockfile`, then `bun run flisk:project` and `bun run flisk:dry-run`. Run `bun run flisk:up` to check the live landscape. Use `flisk status` to inspect it and `flisk down` to stop it.
+Install [Bun](https://bun.sh/docs/installation), [Docker](https://docs.docker.com/get-docker/) (start it), [Tilt](https://docs.tilt.dev/install.html) and the [Flisk CLI](https://github.com/flisk-sh/flisk#installation) first. Run `bun install --frozen-lockfile`; it also installs the Flisk version pinned in `package.json`, which the `bun run` scripts use. Then run `bun run flisk:project` and `bun run flisk:dry-run`. Run `bun run flisk:up` to check the live landscape. Use `flisk status` to inspect it and `flisk down` to stop it.
 
 ## Submit a change
 
