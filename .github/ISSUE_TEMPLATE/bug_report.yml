@@ -1,0 +1,21 @@
+name: Bug report
+description: Report a problem with flisk-example
+body:
+  - type: input
+    id: detail-1
+    attributes:
+      label: "Flisk CLI version (flisk --version)"
+    validations:
+      required: true
+  - type: input
+    id: detail-2
+    attributes:
+      label: "Stack name"
+    validations:
+      required: true
+  - type: textarea
+    id: detail-3
+    attributes:
+      label: "Command output (redacted)"
+    validations:
+      required: true
