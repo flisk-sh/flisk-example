@@ -5,12 +5,12 @@
     "": {
       "name": "flisk-example",
       "devDependencies": {
-        "@flisk-sh/flisk": "1.4.78",
+        "@flisk-sh/flisk": "1.4.82",
       },
     },
   },
   "packages": {
-    "@flisk-sh/flisk": ["@flisk-sh/flisk@1.4.78", "", { "dependencies": { "commander": "^15.0.0" }, "bin": { "flisk": "cli/bin/flisk.js" } }, "sha512-kkHkwdxz92hTuI8f8yYgaz9cXWhjETHZ/23iAzifQRsiHgikw9iWqGTKE00F6wNOjgASmK+/Dai0myuYrXieQw=="],
+    "@flisk-sh/flisk": ["@flisk-sh/flisk@1.4.82", "", { "dependencies": { "commander": "^15.0.0" }, "bin": { "flisk": "cli/bin/flisk.js" } }, "sha512-CEJilOgCc3UbTDaSzwgyq+q5VlhOK65MLa2YhwFb1/uGPp7bgBKK2uMx4LKZ9DDgGR/zlPn5keFaqDaSsS88hg=="],
 
     "commander": ["commander@15.0.0", "", {}, "sha512-z67u4ZhzCL/Tydu1lJARtEZYWbWaN7oYLHbsuzocr6y4N6WZAagG3RQ4FW61V1/0+jImpj293XfrcYnd1qxtPg=="],
   }
