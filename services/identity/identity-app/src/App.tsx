@@ -162,8 +162,8 @@ function App() {
       <footer style={{ textAlign: 'center', marginTop: '40px', color: '#666', fontSize: '14px' }}>
         <p>Built with 💚 using Flisk CLI + Tilt + Bun + Hono + React</p>
         <p>
-          <a href="https://github.com/flisk-sh/flisk" style={{ color: '#e94560' }}>
-            github.com/flisk-sh/flisk
+          <a href="https://github.com/flisk-sh/flisk-cli" style={{ color: '#e94560' }}>
+            github.com/flisk-sh/flisk-cli
           </a>
         </p>
       </footer>
