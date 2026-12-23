@@ -2,6 +2,7 @@
   "name": "identity-app",
   "version": "1.0.0",
   "description": "User dashboard and profile management UI",
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "dev": "vite",

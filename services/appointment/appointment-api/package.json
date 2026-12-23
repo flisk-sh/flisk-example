@@ -2,6 +2,7 @@
   "name": "appointment-api",
   "version": "1.0.0",
   "description": "Scheduling and booking API",
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "dev": "bun run --watch src/index.ts",

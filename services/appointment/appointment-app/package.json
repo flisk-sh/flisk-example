@@ -2,6 +2,7 @@
   "name": "appointment-app",
   "version": "1.0.0",
   "description": "Booking interface UI",
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "dev": "vite",
