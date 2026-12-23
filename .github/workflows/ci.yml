@@ -31,9 +31,13 @@ jobs:
           bash "$RUNNER_TEMP/gel-install.sh"
       - name: Free port 5432
         run: |
-          sudo systemctl stop postgresql.socket 'postgresql@*.socket' 2>/dev/null || true
-          sudo systemctl stop postgresql.service 'postgresql@*.service' 2>/dev/null || true
-          sudo DEBIAN_FRONTEND=noninteractive apt-get remove --purge -y 'postgresql*' >/dev/null 2>&1 || true
+          listeners=$(ss -H -ltn 'sport = :5432')
+          if [ -z "$listeners" ]; then
+            echo "port 5432 is free"
+            exit 0
+          fi
+          sudo systemctl stop postgresql.socket 'postgresql@*.socket' postgresql.service 'postgresql@*.service' 2>/dev/null || true
+          sudo systemctl mask postgresql.service postgresql.socket 2>/dev/null || true
           sudo fuser -k 5432/tcp 2>/dev/null || true
       - name: Install Flisk
         run: npm install --ignore-scripts --global @flisk-sh/flisk@1.4.88
@@ -59,9 +63,13 @@ jobs:
           bash "$RUNNER_TEMP/gel-install.sh"
       - name: Free port 5432
         run: |
-          sudo systemctl stop postgresql.socket 'postgresql@*.socket' 2>/dev/null || true
-          sudo systemctl stop postgresql.service 'postgresql@*.service' 2>/dev/null || true
-          sudo DEBIAN_FRONTEND=noninteractive apt-get remove --purge -y 'postgresql*' >/dev/null 2>&1 || true
+          listeners=$(ss -H -ltn 'sport = :5432')
+          if [ -z "$listeners" ]; then
+            echo "port 5432 is free"
+            exit 0
+          fi
+          sudo systemctl stop postgresql.socket 'postgresql@*.socket' postgresql.service 'postgresql@*.service' 2>/dev/null || true
+          sudo systemctl mask postgresql.service postgresql.socket 2>/dev/null || true
           sudo fuser -k 5432/tcp 2>/dev/null || true
       - name: Install Flisk
         run: npm install --ignore-scripts --global @flisk-sh/flisk@1.4.88
