@@ -1,5 +1,5 @@
 # Multi-stage build for identity-api
-FROM oven/bun:1.2 AS builder
+FROM oven/bun:1.2.23 AS builder
 
 WORKDIR /app
 
@@ -17,7 +17,7 @@ COPY src ./src
 RUN bun run build
 
 # Production stage
-FROM oven/bun:1.2-slim
+FROM oven/bun:1.2.23-slim
 
 WORKDIR /app
 
