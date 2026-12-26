@@ -1,4 +1,4 @@
-FROM oven/bun:1.2 AS builder
+FROM oven/bun:1.2.23 AS builder
 WORKDIR /app
 COPY package.json bun.lockb* ./
 RUN bun install --ignore-scripts --frozen-lockfile
@@ -6,7 +6,7 @@ COPY package.json service.json tsconfig.json ./
 COPY src ./src
 RUN bun run build
 
-FROM oven/bun:1.2-slim
+FROM oven/bun:1.2.23-slim
 WORKDIR /app
 COPY --from=builder /app/dist ./dist
 COPY --from=builder /app/node_modules ./node_modules
